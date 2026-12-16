@@ -48,7 +48,7 @@ public class Archer extends Character {
 
             arrows -= 3;
 
-            startCooldown(1);
+            startCooldown();
         }
     }
 
