@@ -1,2 +1,0 @@
-# Java-CSP-CSS300
-Java CSP CSS300
